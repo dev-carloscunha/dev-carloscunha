@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I'm [Carlos Cunha]! 👋
 
-<!--
-**dev-carloscunha/dev-carloscunha** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a **Software Engineering Student** at IBMR, based in Brazil. 🇧🇷
+Fluent in English and currently focusing on building a strong foundation in Computer Science.
 
-Here are some ideas to get you started:
+### 💻 My Tech Stack & Setup
+- **Learning:** Logic, Algorithms, Data Structures, and Software Design.
+- **English Level:** Full Professional Fluency.
+- **Daily Driver:** Intel i5-10400F | 16GB RAM | NVIDIA GeForce RTX 3060 12GB.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 Goals
+- Secure a Software Engineering Internship or Junior position.
+- Contribute to global open-source projects.
+- Master Full-stack development.
+
+---
+📫 **Connect with me:** [caduzaofodis@gmail.com] | [https://www.linkedin.com/in/carlos-cunha-2b86683aa/]
