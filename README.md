@@ -1,4 +1,4 @@
-# Hi, I'm [Carlos Cunha]! 👋
+# Hi, I'm Carlos Cunha! 👋
 
 I am a **Software Engineering Student** at IBMR, based in Brazil. 🇧🇷
 Fluent in English and currently focusing on building a strong foundation in Computer Science.
@@ -14,4 +14,4 @@ Fluent in English and currently focusing on building a strong foundation in Comp
 - Master Full-stack development.
 
 ---
-📫 **Connect with me:** [caduzaofodis@gmail.com] | [https://www.linkedin.com/in/carlos-cunha-2b86683aa/]
+📫 **Connect with me:** caduzaofodis@gmail.com | https://www.linkedin.com/in/carlos-cunha-2b86683aa/
