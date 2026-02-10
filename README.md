@@ -16,8 +16,8 @@ Fluent in English and currently focusing on building a strong foundation in Comp
 # Logic Challenges & Algorithms 🚀
 This repository is dedicated to my daily studies in Software Engineering. Here, I document my progress in logic, data structures, and problem-solving using Python.
 
-## 🛠️ Challenges Included
-1. **Currency Converter:** A simple tool to convert BRL to USD using basic math and user input. My first project!
+## 🛠️ [Challenges Included](https://github.com/dev-carloscunha/logic-challenges)
+1. **[Currency Converter](https://github.com/dev-carloscunha/logic-challenges/blob/main/converter.py):** A simple tool to convert BRL to USD using basic math and user input. My first project!
 ## 💻 Tech Stack
 - **Language:** Python 3.13
 - **Tools:** VS Code, Git & GitHub
